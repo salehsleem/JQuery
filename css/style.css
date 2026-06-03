@@ -1,0 +1,89 @@
+header {
+    background-image: url("../image/events-heavenly-header.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.layer {
+    background-color: rgba(214, 46, 51, 0.6);
+}
+
+.asideBar {
+    background-color: #414658;
+    height: 100vh;
+    width: 35vh;
+
+}
+
+.asideBar a:hover,
+i:hover {
+    color: #704458 !important;
+}
+
+h1 {
+    font-size: 65px;
+    color: white;
+}
+
+.menuIcon {
+    right: -50%;
+    color: white;
+    top: 45%;
+    cursor: pointer;
+}
+
+.menuIcon i:hover {
+    color: white !important;
+}
+
+.duration h2 {
+    color: white;
+    background-color: #E68285;
+    cursor: pointer;
+}
+
+.duration p {
+    color: black;
+    background-color: #CCCCCC;
+}
+
+.details {
+    background-image: url("../image/invitation-2508607__340.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 150vh;
+}
+
+.content {
+    border: 1px solid white;
+}
+
+.iconfooter i {
+    color: #777777;
+}
+
+.socailIcons a {
+    color: #777777;
+    border: 1px solid #777777;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.socailIcons a:hover {
+    color: white;
+    background-color: red;
+}
+
+.socailIcons i:hover {
+    color: white !important;
+}
+
+.form-control::placeholder {
+    color: #B5A7A7 !important;
+}
